@@ -31,4 +31,4 @@ Questions are specified by the following colon, and answers are separated by sem
 
 **Example Output from LDCalc.py:**
 
-`The error of the solution is 0.444444`
+`The error of the solution is: 0.444444`
