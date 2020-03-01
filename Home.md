@@ -19,4 +19,16 @@ Answers must include all questions given and must also follow the format below:
 
 MULTIPURPOSE: 137 TRAINED PERSONNEL ONLY; 137: TRAINED PERSONNEL ONLY MULTIPURPOSE; 132: MEN; MEN: 132
 
-Questions are specified by the following colon, and answers are separated by semi-colons. All answers and questions are on one line in the .txt file. 
+Questions are specified by the following colon, and answers are separated by semi-colons. All answers and questions are on one line in the .txt file.
+## **Sample Output**
+**Example Ground Truth Answer:**
+
+10: Emergency Manager; 12: two
+
+**Example Generated Answer:**
+
+10: Emergency Emergency; 12: to
+
+**Example Output from LDCalc.py:**
+
+`The error of the solution is 0.444444`
