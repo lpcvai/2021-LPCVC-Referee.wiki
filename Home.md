@@ -1,5 +1,9 @@
 Welcome to the 2020-LPCVC-Referee wiki!
 
+# Referee Workflow
+![](https://raw.githubusercontent.com/lpcvai/2020-LPCVC-Referee/master/workflow.jpg?token=AIN7TWUS3ZPMPNXBG5HLZPS6NZR4Y)
+
+
 # Levenstein Distance Script (LDCalc.py)
 ## **Usage**
 
