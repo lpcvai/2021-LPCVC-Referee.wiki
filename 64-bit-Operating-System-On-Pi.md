@@ -8,7 +8,7 @@ The [CPU](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/) of 
 | Architecture      | aarch64   |  armv7l (32bit) |
 | Total Running Time (seconds) |  **804.593**     |  2178.9579 |
 
-Thus, we strongly recommend our participants to replace their OS on pi.** However, this is not necessary since your solution submission algorithm would not be affected by different OS.**
+Thus, we strongly recommend our participants to replace their OS on pi. **However, this is not necessary since your solution submission algorithm would not be affected by different OS.**
 
 ## Replacing the Operating Systems to Fedora (64-bit) 
 ### _(Note: You can download any other Linux distribution of your own preference, unless you want to do the optional cross-compiling for some packages that takes very long to compile on pi)_
