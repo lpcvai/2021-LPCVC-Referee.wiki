@@ -32,7 +32,7 @@ Follow the instructions [here](https://fedoraproject.org/wiki/Architectures/ARM/
     1. `sudo dnf update`
     2. Install the necessary packages: 
 
-    `sudo dnf install git cmake ninja-build distcc python3-virtualenv python3-devel python3-opencv gstreamer1-plugins-base gstreamer1-plugins-good`
+    `sudo dnf install git cmake ninja-build distcc python3-virtualenv python3-devel python3-opencv gstreamer1-plugins-base gstreamer1-plugins-good gstreamer1 streamer1-devel gstreamer1-libav gstreamer1-plugins-base-devel`
 
     3. Create python virtual environment with opencv. activate the venv (recommended)
     ```bash
@@ -48,7 +48,7 @@ curl -LJO https://github.com/lpcvai/20LPCVC-Video_Track-Sample_Solution/raw/mast
 pip install torch-1.6.0a0%2B503be4e-cp38-cp38-linux_aarch64.whl
 ```
 
-## (Optional) Cross-compiling use DISTCC -- Thanks help from [David Reiss](https://gist.github.com/dreiss)@Facebook
+## (Optional) Cross-compiling use DISTCC -- Thanks for help from [David Reiss](https://gist.github.com/dreiss)@Facebook
 
 Since some packages on Linux does not have native aarch64/arm64 support (e.g., Pytorch and TorchVision), which means you have to build yourself. For pytorch builds on pi may take about 20+ hours, but with distcc cross-compiling with 10 threads CPU it takes less than 60 minutes. 
 
@@ -70,7 +70,7 @@ sudo dnf install cmake clang ninja-build distcc distcc-serve
 * Install necessary Packages on the Pi: 
 ```bash
 sudo dnf update 
-sudo dnf install cmake clang ninja-build distcc gstreamer1-plugins-base gstreamer1-plugins-good gstreamer1 streamer1-devel gstreamer1-libav gstreamer1-plugins-base-devel
+sudo dnf install cmake clang ninja-build distcc
 ```
 * Make symlink for distcc to clang on Pi:
 ```bash
