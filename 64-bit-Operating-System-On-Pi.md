@@ -41,7 +41,7 @@ Follow the instructions [here](https://fedoraproject.org/wiki/Architectures/ARM/
     pip install numpy  # If you have not installed numpy
     ```
 
-7. Download the 64-bit precompiled pytorch wheel from our [github repo](https://github.com/lpcvai/20LPCVC-Video_Track-Sample_Solution/blob/master/torch-1.6.0a0%2B503be4e-cp38-cp38-linux_aarch64.whl) and install. 
+7. Download the 64-bit precompiled pytorch wheel from our [github repo](https://github.com/lpcvai/20LPCVC-Video_Track-Sample_Solution/blob/master/torch-1.6.0a0%2B503be4e-cp38-cp38-linux_aarch64.whl) and install. (This only supports Python3.8)
 ```bash
 curl -LJO https://github.com/lpcvai/20LPCVC-Video_Track-Sample_Solution/raw/master/torch-1.6.0a0%2B503be4e-cp38-cp38-linux_aarch64.whl
 
@@ -65,7 +65,7 @@ Only clang will automatically send the correct arch parameter thourgh distcc.
 * Install necessary packages on the Host machine:
 ```bash
 sudo dnf update 
-sudo dnf install cmake clang ninja-build distcc distcc-serve
+sudo dnf install cmake clang ninja-build distcc distcc-server unzip python3-devel
 ```
 * Install necessary Packages on the Pi: 
 ```bash
