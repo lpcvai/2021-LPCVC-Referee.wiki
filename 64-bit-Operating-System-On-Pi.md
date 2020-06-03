@@ -37,7 +37,7 @@ Follow the instructions [here](https://fedoraproject.org/wiki/Architectures/ARM/
     3. Create python virtual environment with opencv. activate the venv (recommended)
     ```bash
     python -m venv --system-site-packages venv-pytorch
-    . venv/bin/activate(.fish/.zsh)
+    . venv/bin/activate(.fish/.csh)
     pip install numpy  # If you have not installed numpy
     ```
 
