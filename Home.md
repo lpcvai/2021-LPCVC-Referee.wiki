@@ -1,7 +1,57 @@
 Welcome to the 2020-LPCVC-Referee wiki!
 
 # Referee Workflow
-![](https://raw.githubusercontent.com/lpcvai/2020-LPCVC-Referee/master/workflow.jpg?token=AIN7TWUS3ZPMPNXBG5HLZPS6NZR4Y)
+![](https://github.com/lpcvai/2021-LPCVC-Referee/blob/ec945d429b5367465c5eec1ec068321bacc38099/.github/pictures/workflow.jpg)
+
+
+### GitHub Actions [Optional]
+
+The team uses GitHub Actions for automatic deployment to the server. This is done by creating a ssh
+channel through GitHub, which as a result, run a command on the computer to automatically install. The username,
+password, and port is encrypted, and no PR or Fork can trigger a run on the computer.
+
+##### Setting up GitHub Action
+
+![GitHub Action Location](https://github.com/lpcvai/2021-LPCVC-Referee/blob/ec945d429b5367465c5eec1ec068321bacc38099/.github/pictures/github_secret_key.png)    
+
+This page is located under Settings, then Secrets.
+
+You click on New repository secret, and enter the HOST (url to computer), username, password, and port (usually 22).
+
+
+```
+~/scripts/referee.sh
+```
+
+This script can be anything. For this purpose, it will run scripts inside the scripts directory in this repository. 
+
+## Using the Referee (2020)
+
+### Starting the Referee Queue
+
+```bash
+systemctl start lpcvc.service --user
+```
+
+### Seeing the Logs Messages
+
+```bash
+systemctl status lpcvc.service --user
+```
+
+### Manually Enqueuing Submissions
+
+```bash
+touch queue/test.pyz
+```
+Make sure inside the "LPCVC_SUBMISSION_DIR", that there is a file called test.pyz that meets the requirements of running
+the solution.
+
+### Stopping the Referee Queue
+
+```bash
+systemctl stop lpcvc.service --user
+```
 
 
 # Levenstein Distance Script (LDCalc.py)
